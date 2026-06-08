@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Tulip } from "@/components/Tulip";
 import { Lily } from "@/components/Lily";
+import { FillerFoliage } from "@/components/FillerFoliage";
 import { FLOWERS } from "@/data/flowers";
 
 // Bouquet base point (where stems converge & wrap begins)
@@ -124,6 +125,9 @@ export const Bouquet = ({ onFlowerClick, bloomedSet }) => {
       <Leaf x={380} y={500} side="right" rotate={-50} />
       <Leaf x={200} y={540} side="left" rotate={10} />
       <Leaf x={300} y={540} side="right" rotate={10} />
+
+      {/* Filler foliage & decorative flowers (greenery, baby's breath, rose buds, berries) */}
+      <FillerFoliage />
 
       {/* Wrapping paper (in front of stems, behind ribbon bow already inside) */}
       <Wrapping />

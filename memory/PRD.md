@@ -27,11 +27,13 @@
 6. Header/copy positions the experience as a birthday gift.
 
 ## What's Implemented (2026-02)
-- `BouquetPage.jsx` — page shell, header, progress counter, reset, all-discovered celebration.
-- `Bouquet.jsx` — full SVG bouquet (7 flowers, stems, leaves, wrapping cone, ribbon + bow, soft halo).
+- `BouquetPage.jsx` — page shell, header, progress counter, reset, all-discovered celebration, triggers `LoveYouReveal` after all 7 wishes are found AND the final message modal is closed.
+- `Bouquet.jsx` — full SVG bouquet (7 main flowers, stems, leaves, wrapping cone, ribbon + bow, soft halo) + lush filler via `FillerFoliage`.
+- `FillerFoliage.jsx` — non-interactive baby's breath clusters, rose buds, eucalyptus sprigs, fern leaves, berries (pointer-events disabled so they don't block real flower clicks).
 - `Tulip.jsx`, `Lily.jsx` — hand-drawn SVG flower components with bloom states & two palettes each.
 - `Petals.jsx` — 22 framer-motion driven petals continuously falling with random drift.
 - `MessageReveal.jsx` — glassmorphism modal with X / Back-to-bouquet / backdrop close.
+- `LoveYouReveal.jsx` — full-screen finale: 22 floating hearts radiating from center, 14 sparkles, big italic serif "I love you" with letter-by-letter blur-in animation, "Happiest birthday, my whole heart." subtitle, "Hold the moment" CTA.
 - `data/flowers.js` — 7 unique birthday wish messages.
 - Cormorant Garamond + Outfit fonts loaded via Google Fonts.
 - Full keyboard accessibility (Enter / Space) on each flower.

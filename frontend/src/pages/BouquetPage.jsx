@@ -1,14 +1,17 @@
-import { useState, useCallback, useMemo } from "react";
+import { useState, useCallback, useMemo, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles, RotateCcw } from "lucide-react";
 import Bouquet from "@/components/Bouquet";
 import Petals from "@/components/Petals";
 import MessageReveal from "@/components/MessageReveal";
+import LoveYouReveal from "@/components/LoveYouReveal";
 import { FLOWERS, TOTAL_FLOWERS } from "@/data/flowers";
 
 export default function BouquetPage() {
   const [bloomedIds, setBloomedIds] = useState(() => new Set());
   const [activeFlowerId, setActiveFlowerId] = useState(null);
+  const [loveRevealOpen, setLoveRevealOpen] = useState(false);
+  const loveRevealShownRef = useRef(false);
 
   const flowerMap = useMemo(() => {
     const m = new Map();
@@ -34,6 +37,28 @@ export default function BouquetPage() {
   const handleReset = useCallback(() => {
     setBloomedIds(new Set());
     setActiveFlowerId(null);
+    setLoveRevealOpen(false);
+    loveRevealShownRef.current = false;
+  }, []);
+
+  // Trigger the "I love you" reveal once all 7 wishes are found AND
+  // the final message modal has been dismissed.
+  useEffect(() => {
+    if (
+      bloomedIds.size === TOTAL_FLOWERS &&
+      activeFlowerId === null &&
+      !loveRevealShownRef.current
+    ) {
+      const t = setTimeout(() => {
+        setLoveRevealOpen(true);
+        loveRevealShownRef.current = true;
+      }, 700);
+      return () => clearTimeout(t);
+    }
+  }, [bloomedIds, activeFlowerId]);
+
+  const handleCloseLoveReveal = useCallback(() => {
+    setLoveRevealOpen(false);
   }, []);
 
   const activeFlower = activeFlowerId ? flowerMap.get(activeFlowerId) : null;
@@ -207,6 +232,9 @@ export default function BouquetPage() {
 
       {/* Message Modal */}
       <MessageReveal flower={activeFlower} onClose={handleCloseMessage} />
+
+      {/* Grand "I love you" reveal after all 7 wishes found */}
+      <LoveYouReveal open={loveRevealOpen} onClose={handleCloseLoveReveal} />
     </main>
   );
 }
