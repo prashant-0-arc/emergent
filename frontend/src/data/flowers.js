@@ -48,7 +48,7 @@ export const FLOWERS = [
     palette: "blush",
     title: "Clingy & needy",
     message:
-      "I love how clingy you are. How needy you let yourself be with me. Don't ever apologize for it — it's one of my favourite things in the entire world.",
+      "I love how clingy you are. How needy you let yourself be with me. It's one of my favourite things in the entire world.",
   },
   {
     id: "lily-right",
@@ -84,7 +84,7 @@ export const FLOWERS = [
     palette: "blush",
     title: "My promise",
     message:
-      "I'll earn your trust slowly, gently, every single day. I'll make sure this year is full of love for you — and the next one, and the one after that. This is just the beginning, partner.",
+      "I'll earn your trust slowly, gently, every single day. I'll make sure this year is full of love for you — and the next one, and the one after that. This is just the beginning, maya.",
   },
 ];
 
