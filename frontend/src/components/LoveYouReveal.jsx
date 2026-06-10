@@ -4,6 +4,12 @@ import { Heart, Sparkles } from "lucide-react";
 
 const HEART_COUNT = 22;
 const SPARKLE_COUNT = 14;
+const HEART_IDS = Array.from({ length: HEART_COUNT }, () =>
+  `h-${Math.random().toString(36).slice(2, 10)}`
+);
+const SPARKLE_IDS = Array.from({ length: SPARKLE_COUNT }, () =>
+  `s-${Math.random().toString(36).slice(2, 10)}`
+);
 
 const rand = (min, max) => Math.random() * (max - min) + min;
 
@@ -127,15 +133,15 @@ export const LoveYouReveal = ({ open, onClose }) => {
 
           {/* Floating hearts radiating from center */}
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
-            {Array.from({ length: HEART_COUNT }).map((_, i) => (
-              <FloatingHeart key={i} index={i} />
+            {HEART_IDS.map((id, i) => (
+              <FloatingHeart key={id} index={i} />
             ))}
           </div>
 
           {/* Sparkles around the headline */}
           <div className="absolute inset-0 pointer-events-none">
-            {Array.from({ length: SPARKLE_COUNT }).map((_, i) => (
-              <Sparkle key={i} index={i} />
+            {SPARKLE_IDS.map((id, i) => (
+              <Sparkle key={id} index={i} />
             ))}
           </div>
 
@@ -164,7 +170,7 @@ export const LoveYouReveal = ({ open, onClose }) => {
             >
               {LETTERS.map((ch, i) => (
                 <motion.span
-                  key={i}
+                  key={`${ch}-${i}`}
                   initial={{ opacity: 0, y: 40, scale: 0.6, filter: "blur(8px)" }}
                   animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
                   transition={{
@@ -206,7 +212,7 @@ export const LoveYouReveal = ({ open, onClose }) => {
               style={{ color: "#8A797A" }}
               data-testid="love-you-closing-line"
             >
-              Here's to a wonderful, blessed year — full of love for you, Erika. And every year after this one.
+              Here&apos;s to a wonderful, blessed year — full of love for you, Erika. And every year after this one.
             </motion.p>
 
             <motion.button

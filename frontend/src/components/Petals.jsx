@@ -13,6 +13,10 @@ const COLORS = ["#F3C8C9", "#FFB1B5", "#FFE0E3", "#FFD2D7", "#E8B4BC"];
 
 const rand = (min, max) => Math.random() * (max - min) + min;
 
+const PETAL_IDS = Array.from({ length: PETAL_COUNT }, () =>
+  Math.random().toString(36).slice(2, 10)
+);
+
 const Petal = ({ index }) => {
   const cfg = useMemo(() => {
     const startX = rand(0, 100); // %
@@ -75,7 +79,7 @@ export const Petals = () => {
       className="fixed inset-0 z-0 overflow-hidden pointer-events-none"
     >
       {Array.from({ length: PETAL_COUNT }).map((_, i) => (
-        <Petal key={i} index={i} />
+        <Petal key={PETAL_IDS[i]} index={i} />
       ))}
     </div>
   );

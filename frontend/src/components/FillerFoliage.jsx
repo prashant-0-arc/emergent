@@ -20,8 +20,8 @@ const BabysBreath = ({ x, y, scale = 1, tint = "#FFF6F0" }) => {
       transform={`translate(${x},${y}) scale(${scale})`}
       style={{ pointerEvents: "none" }}
     >
-      {positions.map(([cx, cy, r], i) => (
-        <g key={i}>
+      {positions.map(([cx, cy, r]) => (
+        <g key={`bb-${cx}-${cy}`}>
           <circle
             cx={cx}
             cy={cy}
@@ -89,8 +89,8 @@ const EucalyptusSprig = ({ x, y, rotate = 0, scale = 1, flip = false }) => {
         strokeWidth="0.7"
         fill="none"
       />
-      {leaves.map(([lx, ly], i) => (
-        <g key={i}>
+      {leaves.map(([lx, ly]) => (
+        <g key={`euc-${lx}-${ly}`}>
           <ellipse
             cx={lx}
             cy={ly}
@@ -127,8 +127,8 @@ const FernLeaf = ({ x, y, rotate = 0, scale = 1, flip = false }) => (
       strokeWidth="0.6"
       fill="none"
     />
-    {[6, 14, 22, 30, 38].map((dy, i) => (
-      <g key={i}>
+    {[6, 14, 22, 30, 38].map((dy) => (
+      <g key={`fern-${dy}`}>
         <path
           d={`M 0 ${-dy} Q -8 ${-dy - 4} -14 ${-dy - 1}`}
           stroke="#7BA269"
