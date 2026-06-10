@@ -191,11 +191,22 @@ export const LoveYouReveal = ({ open, onClose }) => {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 2.6, duration: 0.9 }}
-              className="font-serif-display italic font-light text-xl sm:text-2xl mb-8"
+              className="font-serif-display italic font-light text-xl sm:text-2xl mb-3"
               style={{ color: "#4A3B3C" }}
               data-testid="love-you-subtitle"
             >
-              Happiest birthday, my whole heart.
+              Happy birthday, mahal ko.
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 2.85, duration: 0.9 }}
+              className="font-sans-light text-sm sm:text-base mb-8 max-w-lg mx-auto leading-relaxed"
+              style={{ color: "#8A797A" }}
+              data-testid="love-you-closing-line"
+            >
+              Here's to a wonderful, blessed year — full of love for you, Erika. And every year after this one.
             </motion.p>
 
             <motion.button
@@ -204,7 +215,7 @@ export const LoveYouReveal = ({ open, onClose }) => {
               onClick={onClose}
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 3.0, duration: 0.7 }}
+              transition={{ delay: 3.15, duration: 0.7 }}
               className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full font-sans-light text-xs tracking-[0.28em] uppercase transition-transform hover:scale-[1.04] active:scale-[0.97]"
               style={{
                 background: "linear-gradient(135deg, #C07C88 0%, #B76E79 100%)",

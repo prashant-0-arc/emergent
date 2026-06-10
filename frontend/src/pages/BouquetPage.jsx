@@ -87,7 +87,7 @@ export default function BouquetPage() {
           className="font-sans-light text-[10px] tracking-[0.32em] uppercase"
           style={{ color: "#8A797A" }}
         >
-          A gift, hand-arranged
+          For Erika, with love
         </span>
       </div>
 
@@ -131,7 +131,7 @@ export default function BouquetPage() {
               className="font-sans-light text-[10px] tracking-[0.32em] uppercase"
               style={{ color: "#8A797A" }}
             >
-              For someone deeply special
+              For my love, Erika
             </span>
           </div>
 
@@ -140,7 +140,7 @@ export default function BouquetPage() {
             style={{ color: "#4A3B3C" }}
             data-testid="page-heading"
           >
-            Happy Birthday,
+            Happy Birthday, Erika
             <br />
             <em
               className="font-light italic"
@@ -155,7 +155,7 @@ export default function BouquetPage() {
             style={{ color: "#8A797A" }}
             data-testid="page-subtitle"
           >
-            Tap each tulip and lily to watch it bloom — a little wish waits inside every one.
+            Tap each tulip and lily, mahal — a little wish waits inside every one of them.
           </p>
         </motion.div>
 
@@ -224,7 +224,7 @@ export default function BouquetPage() {
               style={{ color: "#B76E79" }}
               data-testid="all-discovered-message"
             >
-              every wish gathered — happy birthday again, beautiful one.
+              every wish gathered — happy birthday, mahal ko.
             </motion.div>
           )}
         </AnimatePresence>

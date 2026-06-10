@@ -1,6 +1,5 @@
-// 7 flowers arranged in the bouquet — mix of tulips and lilies.
-// Each carries a personalized birthday message that reveals on bloom.
-// Positions are SVG coordinates inside a 500x750 viewBox.
+// 7 personalized birthday wishes for Erika.
+// Each carries a moment, a feeling, or a promise — revealed one bloom at a time.
 
 export const FLOWERS = [
   {
@@ -11,9 +10,9 @@ export const FLOWERS = [
     rotate: 0,
     scale: 1.05,
     palette: "cream",
-    title: "Wish No. 1",
+    title: "For Erika",
     message:
-      "Happy birthday, my favourite person. The sun rose a little softer today — it knew it had to share the sky with you.",
+      "Happy birthday, my love Erika. I gathered every flower I could find — and somehow none of them are as soft, as warm, or as quietly beautiful as you are.",
   },
   {
     id: "tulip-left-high",
@@ -23,9 +22,9 @@ export const FLOWERS = [
     rotate: -14,
     scale: 0.95,
     palette: "blush",
-    title: "Wish No. 2",
+    title: "Your kindness",
     message:
-      "Every tulip in this bouquet is a little memory of you laughing. I gathered them all so you'd never run out.",
+      "Thank you for the way you treat me — with so much affection, so much kindness. You make caring look effortless, and I notice every single bit of it.",
   },
   {
     id: "tulip-right-high",
@@ -35,9 +34,9 @@ export const FLOWERS = [
     rotate: 14,
     scale: 0.95,
     palette: "rose",
-    title: "Wish No. 3",
+    title: "What I see",
     message:
-      "May this year bring you slow mornings, golden afternoons, and someone (me, hopefully) who notices every small win.",
+      "You don't always say it out loud — but I see it in your face. The quiet happiness when we're together, the way you don't want to hang up. I see it, mahal. And it means the world.",
   },
   {
     id: "lily-left",
@@ -47,9 +46,9 @@ export const FLOWERS = [
     rotate: -18,
     scale: 0.9,
     palette: "blush",
-    title: "Wish No. 4",
+    title: "Clingy & needy",
     message:
-      "You bloom in every room you walk into. Today the whole world gets to celebrate what I get to witness every day.",
+      "I love how clingy you are. How needy you let yourself be with me. Don't ever apologize for it — it's one of my favourite things in the entire world.",
   },
   {
     id: "lily-right",
@@ -59,9 +58,9 @@ export const FLOWERS = [
     rotate: 18,
     scale: 0.9,
     palette: "cream",
-    title: "Wish No. 5",
+    title: "Our silence",
     message:
-      "Make a wish. I already made mine — and somehow, it keeps coming true the longer I know you.",
+      "The way we can just sit on call, doing our own thing, not saying a word — that's a kind of love I didn't know existed. Your silence feels like home.",
   },
   {
     id: "tulip-left-low",
@@ -71,9 +70,9 @@ export const FLOWERS = [
     rotate: -8,
     scale: 0.88,
     palette: "rose",
-    title: "Wish No. 6",
+    title: "Soon, mahal",
     message:
-      "Here's to your laugh, your curiosity, the way you make tea, the way you tell stories — to all of it, today and every day.",
+      "I really hope we get to see each other soon — so I can show you in person how much I care. How much I adore you. How much I already love being yours.",
   },
   {
     id: "tulip-right-low",
@@ -83,9 +82,9 @@ export const FLOWERS = [
     rotate: 8,
     scale: 0.88,
     palette: "blush",
-    title: "Final Wish",
+    title: "My promise",
     message:
-      "If a bouquet could whisper, this one would say: you are deeply, ridiculously, unmistakably loved. Happy birthday.",
+      "I'll earn your trust slowly, gently, every single day. I'll make sure this year is full of love for you — and the next one, and the one after that. This is just the beginning, partner.",
   },
 ];
 
